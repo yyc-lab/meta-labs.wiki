@@ -1,5 +1,3 @@
-:construction: Under construction :construction: 
-
 # Stage 1: Install the Required Tools
 You will need to install the following on your computer
 - Docker - installation instructions https://docs.docker.com/v17.09/engine/installation/
