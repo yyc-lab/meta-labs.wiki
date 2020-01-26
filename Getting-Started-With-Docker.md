@@ -4,7 +4,7 @@ You will need to install the following on your computer
 - Docker Compose - installation instructions https://docs.docker.com/compose/install/
 
 # Stage 2: Fill out the environment variables
-Within the repo is a `.env.sample` file. Duplicate it into a new file called `.env`. Anywhere that there is some in angle brackets (eg. <USERNAME>) you will need to fill if with information specific to you.
+Within the repo is a `.env.sample` file. Duplicate it into a new file called `.env`. Anywhere that there is some in angle brackets (eg. `<USERNAME>`) you will need to fill if with information specific to you.
 
 # Stage 3: Build the containers
 There is a `Dockerfile` in the root of the repository. This tells Docker what steps are needed in order to build the container.
