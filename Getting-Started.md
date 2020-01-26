@@ -1,3 +1,13 @@
+# Project Structure
+There are two pieces of the project that are linked but run independently
+1) An Express API server for communicating to the database
+2) A Webpack dev server for building the frontend
+
+The webpack dev server is embedded in the frontend directory, and puts the results of the build into `frontend/build`.
+The Express server responds to `/api` requests, and sends out the built React assets from `frontend/build` to all other requests.
+Once the React assets are built, the webpack server doesn't technically need to keep running. It is super useful for hot reloading though, so better to keep it going.
+
+# Dev Server Setup
 There are two main ways of getting started with the reposity.
 
 ## Option 1: Docker & Docker Compose
