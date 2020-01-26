@@ -9,6 +9,7 @@ There is also a `docker-compose.yml` in the root of the repository. This is used
 To build the containers, all you have to do is run this command:  `docker-compose build`
 
 # Stage 3: Running the containers
+:construction: Under Construction - you'll still need to run the React server inside the frontend locally :construction: 
 To start all of the containers needed to get your app running, run the following command: `docker-compose up`.
 The first time it runs it'll take awhile, since it'll have to get the database going. After that, it's doesn't take long.
 
