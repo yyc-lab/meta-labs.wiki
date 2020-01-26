@@ -17,6 +17,8 @@ $ (cd frontend && npm i)
 ```
 
 # Starting a Development Server
-Within one terminal, run `npm start` to start the API server
-Within another terminal, run `(cd frontend && npm start) to start the webpack build server
+Within one terminal, run `npm start` to start the API server.
+
+Within another terminal, run `(cd frontend && npm start)` to start the webpack build server.
+
 You should now be able to access the app at `localhost:3030`
